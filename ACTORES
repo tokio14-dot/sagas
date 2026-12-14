@@ -2,14 +2,19 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo=""group-title="ACTORES",actores
 actores
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/1xVMlB2Ufj8MtXzZkfQlPoadRMm.jpg",adam sandler
+https://raw.githubusercontent.com/tokio14-dot/ACTORES/refs/heads/main/Adam%20sandler
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/sVuTm1w5G6ofrx4lRjy64D7MRiS.jpg",jackie chan
 https://raw.githubusercontent.com/tokio14-dot/ACTORES/refs/heads/main/Jackie%20Chan
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/A1XBu3CffBpSK8HEIJM8q7Mn4lz.jpg",Bruce Willis
 https://raw.githubusercontent.com/tokio14-dot/ACTORES/refs/heads/main/Bruce%20Willis
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/1xVMlB2Ufj8MtXzZkfQlPoadRMm.jpg",adam sandler
-https://raw.githubusercontent.com/tokio14-dot/ACTORES/refs/heads/main/Adam%20sandler
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/m3uLikdhi9qObRvGVHsKX5H93lR.jpg",Chuck Norris
+https://raw.githubusercontent.com/tokio14-dot/ACTORES/refs/heads/main/Chuck%20Norris
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/5YJsrm2PPU0Zsrdly4IvGWtrZMz.jpg",Clint Eastwood
 https://raw.githubusercontent.com/tokio14-dot/ACTORES/refs/heads/main/Clint%20Eastwood
